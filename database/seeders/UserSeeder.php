@@ -10,17 +10,25 @@ class UserSeeder extends Seeder
 {
     public function run(): void
     {
-        // =========================================================================
-        // SUPERADMINISTRADOR MAESTRO POR DEFECTO, CAMBIAR AL QUE SE SOLICITE A LA HORA DE LA ENTREGA
-        // TAMBIEN EN CONFIGURACIONSEEDER
-        // =========================================================================
         User::firstOrCreate(
             ['clave' => 'Superadmin'],
             [
                 'nombre'   => 'Superadmin',
                 'ap_pat'   => '1',
-                'email'    => 'a323352@alumnos.uaslp.mx',
-                'password' => Hash::make('externo'),
+                'email'    => 'ingenieriamantenimientouaslp@gmail.com',
+                'password' => Hash::make('M9wLb1f61uVe'),
+                'rol'      => 'Superadministrador',
+                'activo'   => 1,
+            ]
+        );
+
+        User::firstOrCreate(
+            ['clave' => 'SuperadminRes'],
+            [
+                'nombre'   => 'SuperadminRes',
+                'ap_pat'   => '2',
+                'email'    => 'uaslpmantenimientofi@gmail.com',
+                'password' => Hash::make('532JoI2mejvQ'),
                 'rol'      => 'Superadministrador',
                 'activo'   => 1,
             ]
